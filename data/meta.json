@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:00:15+00:00",
+ "updated": "2026-12-08T17:14:24+00:00",
  "demo": false,
  "order": {
   "Latin America": [
@@ -26,8 +26,8 @@
   },
   "all/worldbank": {
    "ok": true,
-   "at": "2026-12-07T17:32:07+00:00",
-   "last_ok": "2026-12-07T17:32:07+00:00"
+   "at": "2026-12-08T17:00:32+00:00",
+   "last_ok": "2026-12-08T17:00:32+00:00"
   },
   "all/fred:DGS10": {
    "ok": false,
@@ -36,43 +36,43 @@
   },
   "brazil/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:35:14+00:00",
-   "last_ok": "2026-12-07T17:35:14+00:00"
+   "at": "2026-12-08T17:03:39+00:00",
+   "last_ok": "2026-12-08T17:03:39+00:00"
   },
   "brazil/bcb:432": {
    "ok": true,
-   "at": "2026-12-07T17:35:15+00:00",
-   "last_ok": "2026-12-07T17:35:15+00:00"
+   "at": "2026-12-08T17:03:40+00:00",
+   "last_ok": "2026-12-08T17:03:40+00:00"
   },
   "brazil/bcb:13522": {
    "ok": true,
-   "at": "2026-12-07T17:35:16+00:00",
-   "last_ok": "2026-12-07T17:35:16+00:00"
+   "at": "2026-12-08T17:03:40+00:00",
+   "last_ok": "2026-12-08T17:03:40+00:00"
   },
   "brazil/bcb:13621": {
    "ok": true,
-   "at": "2026-12-07T17:35:16+00:00",
-   "last_ok": "2026-12-07T17:35:16+00:00"
+   "at": "2026-12-08T17:03:41+00:00",
+   "last_ok": "2026-12-08T17:03:41+00:00"
   },
   "brazil/bcb:13762": {
    "ok": true,
-   "at": "2026-12-07T17:35:17+00:00",
-   "last_ok": "2026-12-07T17:35:17+00:00"
+   "at": "2026-12-08T17:03:41+00:00",
+   "last_ok": "2026-12-08T17:03:41+00:00"
   },
   "brazil/tesouro": {
    "ok": true,
-   "at": "2026-12-07T17:35:45+00:00",
-   "last_ok": "2026-12-07T17:35:45+00:00"
+   "at": "2026-12-08T17:04:09+00:00",
+   "last_ok": "2026-12-08T17:04:09+00:00"
   },
   "brazil/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:40:54+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:04:10+00:00",
+   "last_ok": "2026-12-08T17:04:10+00:00"
   },
   "mexico/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:36:12+00:00",
-   "last_ok": "2026-12-07T17:36:12+00:00"
+   "at": "2026-12-08T17:04:10+00:00",
+   "last_ok": "2026-12-08T17:04:10+00:00"
   },
   "mexico/banxico": {
    "ok": false,
@@ -81,8 +81,8 @@
   },
   "mexico/bis:policy": {
    "ok": true,
-   "at": "2026-12-07T17:36:18+00:00",
-   "last_ok": "2026-12-07T17:36:18+00:00"
+   "at": "2026-12-08T17:04:13+00:00",
+   "last_ok": "2026-12-08T17:04:13+00:00"
   },
   "mexico/fred:IRLTLT01MXM156N": {
    "ok": false,
@@ -90,54 +90,54 @@
    "last_ok": "2026-11-27T15:28:30+00:00"
   },
   "mexico/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:44:03+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:07:20+00:00",
+   "last_ok": "2026-12-08T17:07:20+00:00"
   },
   "colombia/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:39:52+00:00",
-   "last_ok": "2026-12-07T17:39:52+00:00"
+   "at": "2026-12-08T17:07:20+00:00",
+   "last_ok": "2026-12-08T17:07:20+00:00"
   },
   "colombia/trm:datos.gov.co": {
    "ok": true,
-   "at": "2026-12-07T17:39:56+00:00",
-   "last_ok": "2026-12-07T17:39:56+00:00"
+   "at": "2026-12-08T17:07:23+00:00",
+   "last_ok": "2026-12-08T17:07:23+00:00"
   },
   "colombia/bis:policy": {
    "ok": true,
-   "at": "2026-12-07T17:40:04+00:00",
-   "last_ok": "2026-12-07T17:40:04+00:00"
+   "at": "2026-12-08T17:07:31+00:00",
+   "last_ok": "2026-12-08T17:07:31+00:00"
   },
   "colombia/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:44:05+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:07:32+00:00",
+   "last_ok": "2026-12-08T17:07:32+00:00"
   },
   "chile/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:40:31+00:00",
-   "last_ok": "2026-12-07T17:40:31+00:00"
+   "at": "2026-12-08T17:07:32+00:00",
+   "last_ok": "2026-12-08T17:07:32+00:00"
   },
   "chile/mindicador:tpm": {
    "ok": false,
-   "error": "GET https://mindicador.cl/api/tpm/2025 failed: The read operation timed out",
+   "error": "GET https://mindicador.cl/api/tpm/2025 failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "last_ok": "2026-12-06T14:44:07+00:00"
   },
   "chile/mindicador:uf": {
    "ok": false,
-   "error": "GET https://mindicador.cl/api/uf/2025 failed: The read operation timed out",
+   "error": "GET https://mindicador.cl/api/uf/2025 failed: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "last_ok": "2026-12-06T14:44:07+00:00"
   },
   "chile/mindicador:ipc": {
-   "ok": false,
-   "error": "GET https://mindicador.cl/api/ipc/2025 failed: The read operation timed out",
-   "last_ok": "2026-12-06T14:44:08+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:07:56+00:00",
+   "last_ok": "2026-12-08T17:07:56+00:00"
   },
   "chile/bis:policy": {
    "ok": true,
-   "at": "2026-12-07T17:49:53+00:00",
-   "last_ok": "2026-12-07T17:49:53+00:00"
+   "at": "2026-12-08T17:07:57+00:00",
+   "last_ok": "2026-12-08T17:07:57+00:00"
   },
   "chile/fred:IRLTLT01CLM156N": {
    "ok": false,
@@ -146,23 +146,23 @@
   },
   "chile/news": {
    "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
+   "error": "GET https://news.google.com/rss/search failed: HTTP Error 429: Too Many Requests",
    "last_ok": "2026-12-06T14:47:14+00:00"
   },
   "south_africa/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:53:28+00:00",
-   "last_ok": "2026-12-07T17:53:28+00:00"
+   "at": "2026-12-08T17:11:11+00:00",
+   "last_ok": "2026-12-08T17:11:11+00:00"
   },
   "south_africa/sarb": {
    "ok": true,
-   "at": "2026-12-07T17:53:29+00:00",
-   "last_ok": "2026-12-07T17:53:29+00:00"
+   "at": "2026-12-08T17:11:12+00:00",
+   "last_ok": "2026-12-08T17:11:12+00:00"
   },
   "south_africa/bis:policy": {
    "ok": true,
-   "at": "2026-12-07T17:53:57+00:00",
-   "last_ok": "2026-12-07T17:53:57+00:00"
+   "at": "2026-12-08T17:11:13+00:00",
+   "last_ok": "2026-12-08T17:11:13+00:00"
   },
   "south_africa/fred:IRLTLT01ZAM156N": {
    "ok": false,
@@ -170,39 +170,39 @@
    "last_ok": "2026-11-27T15:36:02+00:00"
   },
   "south_africa/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:24+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:20+00:00",
+   "last_ok": "2026-12-08T17:14:20+00:00"
   },
   "egypt/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:57:31+00:00",
-   "last_ok": "2026-12-07T17:57:31+00:00"
+   "at": "2026-12-08T17:14:20+00:00",
+   "last_ok": "2026-12-08T17:14:20+00:00"
   },
   "egypt/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:24+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:21+00:00",
+   "last_ok": "2026-12-08T17:14:21+00:00"
   },
   "nigeria/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:57:55+00:00",
-   "last_ok": "2026-12-07T17:57:55+00:00"
+   "at": "2026-12-08T17:14:21+00:00",
+   "last_ok": "2026-12-08T17:14:21+00:00"
   },
   "nigeria/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:25+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:21+00:00",
+   "last_ok": "2026-12-08T17:14:21+00:00"
   },
   "ghana/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:58:25+00:00",
-   "last_ok": "2026-12-07T17:58:25+00:00"
+   "at": "2026-12-08T17:14:21+00:00",
+   "last_ok": "2026-12-08T17:14:21+00:00"
   },
   "ghana/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:26+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:22+00:00",
+   "last_ok": "2026-12-08T17:14:22+00:00"
   },
   "angola/fx:yahoo": {
    "ok": false,
@@ -211,33 +211,33 @@
   },
   "angola/fx:open.er-api": {
    "ok": true,
-   "at": "2026-12-07T17:58:53+00:00",
-   "last_ok": "2026-12-07T17:58:53+00:00"
+   "at": "2026-12-08T17:14:22+00:00",
+   "last_ok": "2026-12-08T17:14:22+00:00"
   },
   "angola/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:26+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:23+00:00",
+   "last_ok": "2026-12-08T17:14:23+00:00"
   },
   "kenya/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:59:22+00:00",
-   "last_ok": "2026-12-07T17:59:22+00:00"
+   "at": "2026-12-08T17:14:23+00:00",
+   "last_ok": "2026-12-08T17:14:23+00:00"
   },
   "kenya/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:27+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:23+00:00",
+   "last_ok": "2026-12-08T17:14:23+00:00"
   },
   "zambia/fx:yahoo": {
    "ok": true,
-   "at": "2026-12-07T17:59:47+00:00",
-   "last_ok": "2026-12-07T17:59:47+00:00"
+   "at": "2026-12-08T17:14:23+00:00",
+   "last_ok": "2026-12-08T17:14:23+00:00"
   },
   "zambia/news": {
-   "ok": false,
-   "error": "GET https://news.google.com/rss/search failed: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T14:50:27+00:00"
+   "ok": true,
+   "at": "2026-12-08T17:14:24+00:00",
+   "last_ok": "2026-12-08T17:14:24+00:00"
   }
  },
  "names": {
